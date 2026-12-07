@@ -1,0 +1,8 @@
+{
+  "icon": "png/X360WMV.png",
+  "banner": "png/X360WMV.png",
+  "screenshots": ["png/screenshotwmv.png"],
+  "requirements": ["Windows PC"],
+  "featured": false,
+  "download": ".exe"
+}
